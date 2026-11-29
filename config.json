@@ -1,8 +1,7 @@
 {
   "dns": [
-    "http://adapsil.top",
-    "http://intx.foo",
-    "http://fbld.link"
+    "http://adap.foo",
+    "http://intx.foo"
   ],
   "epg": "http://b7.si/epg",
   "wa": "5551998863649",
@@ -18,25 +17,7 @@
     "Portugal",
     "Portugal Esportes"
   ],
-  "nomes": {
-    "[24H] 3 ESPIAS DEMAIS": "Três Espiãs Demais! (2002)",
-    "[24H] AHHH! MONSTROS": "Aaahh!!! Monstros (1994)",
-    "[24H] BEN 10: OMINIVERSE": "Ben 10: Omniverse (2012)",
-    "[24H] CINE: HANNA-BARBERA": "The Hanna-Barbera New Cartoon Series (1962)",
-    "[24H] CLUBE DA LULUZINHA": "Luluzinha (1995)",
-    "[24H] COIOTE E PAPALEGUAS": "Coleção Looney Tunes: Aventuras com Papa-Léguas (2004)",
-    "[24H] DPA MINI: DETETIVE DO PREDIO AZUL": "D.P.A. Mini (2023)",
-    "[24H] GASPARZINHO E SEUS AMIGOS": "As Novas Aventuras de Gasparzinho (1996)",
-    "[24H] HORA DA AVENTURA": "Hora de Aventura (2010)",
-    "[24H] INSPETOR BUGINGANGA": "Inspetor Bugiganga (1983)",
-    "[24H] MORTAL KOMBAT: DESENHO ANIMADO": "Mortal Kombat: Os Defensores da Terra (1996)",
-    "[24H] MUTLEY E DICK VIGARISTA": "Dick Vigarista e Muttley (1969)",
-    "[24H] O SHOW DOS LOONEY TOONES": "O Show dos Looney Tunes (2011)",
-    "[24H] URSINHO POOH E TIGRAO": "As Muitas Aventuras do Ursinho Pooh (1977)",
-    "HOMEM DE FERRO - 24RHS": "Homem de Ferro (1994)",
-    "JACKIE CHAN E AMIGOS - 24HRS": "As Aventuras de Jackie Chan (2000)",
-    "RUGRATS - 24RHS NEW": "Rugrats: Os Anjinhos (1991)"
-  },
+  "nomes": {},
   "planos": [
     {
       "n": "1 mês",
@@ -69,5 +50,9 @@
       "tag": ""
     }
   ],
+  "ver": 1035,
+  "verUrl": "https://drive.google.com/file/d/1K_7pxw_JXvDWGJ0OzfZRGUZAZglKfAC7/view?usp=drive_link",
+  "verMsg": "Baixe novo pacote de atualizações IMPORTANTES.",
+  "verAl": true,
   "avisos": []
 }
